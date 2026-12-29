@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "我的车机源",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000C1",
+      "name": "Homebrew",
+      "version": "1.6.3-zh",
+      "versionCode": 1604,
+      "summary": "Homebrew 汉化版 1.6.3-zh（GB2312 中文字体修复）",
+      "author": "cghzzz5 / 你的名字",
+      "url": "Homebrew_CN_v1.6.3-zh_TB.vbf",
+      "size": 4788674,
+      "sha256": "4b1228ad054ef7a2a87b65194b907773acd84733479d3d12f05efb9ce4f991f3",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
