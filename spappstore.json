@@ -4,15 +4,16 @@
   "discoverable": false,
   "apps": [
     {
-      "id": "0x000000C1",
-      "name": "Homebrew",
-      "version": "1.6.3-zh",
-      "versionCode": 1604,
-      "summary": "Homebrew 汉化版 1.6.3-zh（GB2312 中文字体修复）",
-      "author": "cghzzz5 / 你的名字",
-      "url": "Homebrew_CN_v1.6.3-zh_TB.vbf",
-      "size": 4788674,
-      "sha256": "4b1228ad054ef7a2a87b65194b907773acd84733479d3d12f05efb9ce4f991f3",
+      "id": "0x000000B9",
+      "name": "CarPlay Plus",
+      "version": "v20",
+      "versionCode": 20,
+      "summary": "CarPlay Plus v20（社区版）",
+      "author": "社区",
+      "url": "carplayPLUS_v20_store.zip",
+      "size": 2358393,
+      "sha256": "b2dba4456476413d2677c7936ce09c9c23ed468955f90e1eb48a7281743fa8c8",
+      "icon": "images/0x000000B9.png",
       "ihu": [
         "3.2"
       ]
