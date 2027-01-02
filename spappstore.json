@@ -17,6 +17,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x000000DB",
+      "name": "CarPlay Full+",
+      "version": "0.8.11",
+      "versionCode": 63,
+      "summary": "CarPlay Full+ v63：新增开机启动开关（默认关闭），携带开机服务 CarPlayFullSvc.exe；保留无同意页",
+      "author": "CarPlay Full+",
+      "url": "hybrid_v63_app.zip",
+      "size": 976518,
+      "sha256": "9ebba2e5b3bf8058608dce1f78d7b2b7c404f1d2d7b05c2877590a17f9dbcdf6",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
