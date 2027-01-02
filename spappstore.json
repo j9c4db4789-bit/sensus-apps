@@ -22,12 +22,12 @@
       "id": "0x000000DB",
       "name": "CarPlay Full+",
       "version": "0.8.11",
-      "versionCode": 64,
-      "summary": "CarPlay Full+ v64：修复开机启动服务注册（Qt 服务握手）与启动时机（开机 75 秒后只请求一次），保留无同意页",
+      "versionCode": 65,
+      "summary": "CarPlay Full+ v65：打开默认全屏；半屏保留「全屏」「设置」按钮；补齐「帧」「率」字库修复帧率乱码",
       "author": "CarPlay Full+",
-      "url": "hybrid_v64_app.zip",
-      "size": 979120,
-      "sha256": "d69b43fdc3fc6693bb286f75e5e8eea7d6663dea28c39a4192c4109c178e99d7",
+      "url": "hybrid_v65_app.zip",
+      "size": 1009192,
+      "sha256": "15bc7a360fef7f587bc12b1e02dd4fa1aedda7cb25952c8649134d7e9451b277",
       "ihu": [
         "3.2"
       ]
